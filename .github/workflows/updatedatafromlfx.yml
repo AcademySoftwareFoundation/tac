@@ -16,13 +16,13 @@ jobs:
         with:
           client-id: ${{ vars.APP_CLIENT_ID }}
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
-      - uses: jmertic/lfx-tac-actions@13097c41322c4d3b77ff202c67eb4de5e1a9439b # 20261123
+      - uses: jmertic/lfx-tac-actions@0489d75873f92b6ec453aba2f7becf49413f819f # 20261201
         with:
           landscape_url: https://landscape.aswf.io
           lfx_tac_committee_url: https://projectadmin.lfx.linuxfoundation.org/project/a09410000182dD2AAI/collaboration/committees/81ed2abc-d041-495b-be89-0dffedf8ce85
           tac_agenda_gh_project_url: https://github.com/orgs/AcademySoftwareFoundation/projects/19
           tac_gh_repo_url: ${{ github.server_url }}/${{ github.repository }}
-          checkcommitteeurls: true
+          checkcommitteeurl: true
         env:
           token: ${{ steps.app-token.outputs.token }}
           repository: ${{ github.repository }}
