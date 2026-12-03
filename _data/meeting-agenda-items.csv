@@ -1,4 +1,5 @@
 title,url,number,scheduled_date,status,last_review_date,meeting_label
+New Project Proposal - OpenTrackIO,https://github.com/AcademySoftwareFoundation/tac/issues/1184,1184,2026-11-11,In Voting,,1-new-project-wg
 2026 TAC Priorities,https://github.com/AcademySoftwareFoundation/tac/issues/1208,1208,2026-03-04,On Hold,,3-tac-meeting-long
 Open Review Initiative,https://github.com/AcademySoftwareFoundation/tac/issues/436,436,2026-12-09,Upcoming Meeting Agenda Items,2025-10-01,2-annual-review
 Open Path Guiding Library (OpenPGL),https://github.com/AcademySoftwareFoundation/tac/issues/1218,1218,2027-01-13,Future Meeting Agenda Items,,2-annual-review
@@ -9,7 +10,6 @@ OpenTimelineIO,https://github.com/AcademySoftwareFoundation/tac/issues/477,477,2
 Dailies Notes Assistant (DNA),https://github.com/AcademySoftwareFoundation/tac/issues/1040,1040,2027-01-06,Future Meeting Agenda Items,,2-annual-review
 Zero Trust Working Group,https://github.com/AcademySoftwareFoundation/tac/issues/621,621,2027-01-20,Future Meeting Agenda Items,2026-10-28,2-annual-review
 Open Shading Language,https://github.com/AcademySoftwareFoundation/tac/issues/437,437,2027-10-27,Future Meeting Agenda Items,2026-10-28,2-annual-review
-New Project Proposal - OpenTrackIO,https://github.com/AcademySoftwareFoundation/tac/issues/1184,1184,2026-11-11,Upcoming Meeting Agenda Items,,1-new-project-wg
 OpenAssetIO,https://github.com/AcademySoftwareFoundation/tac/issues/516,516,2027-02-17,Future Meeting Agenda Items,2025-09-17,2-annual-review
 OpenFX,https://github.com/AcademySoftwareFoundation/tac/issues/514,514,2027-10-13,Future Meeting Agenda Items,2026-10-14,2-annual-review
 AGENDA TOPIC: agent skills repo,https://github.com/AcademySoftwareFoundation/tac/issues/1467,1467,,Next Meeting Agenda Items,,4-tac-meeting-short
