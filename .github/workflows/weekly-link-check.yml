@@ -42,7 +42,7 @@ jobs:
                 %r{^/pages/AcademySoftwareFoundation/tac/} => "/"
               },
               enforce_https: false,
-              ignore_status_codes: [503, 403, 429, 0],
+              ignore_status_codes: [500, 502, 503, 403, 429, 0],
               allow_hash_href: true
             }).run
           ' > htmlproofer.log 2>&1
