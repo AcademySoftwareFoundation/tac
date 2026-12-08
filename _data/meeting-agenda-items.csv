@@ -1,27 +1,28 @@
 title,url,number,scheduled_date,status,last_review_date,meeting_label
+Dailies Notes Assistant (DNA),https://github.com/AcademySoftwareFoundation/tac/issues/1040,1040,2027-01-06,Next Meeting Agenda Items,,2-annual-review
+D&I Working Group,https://github.com/AcademySoftwareFoundation/tac/issues/473,473,2027-01-06,Next Meeting Agenda Items,2026-01-21,2-annual-review
+Add Guide,https://github.com/AcademySoftwareFoundation/aswf-landscape/pull/1105,1105,2027-01-06,Upcoming Meeting Agenda Items,,
+AGENDA TOPIC: GitHub Security Manager role,https://github.com/AcademySoftwareFoundation/tac/issues/1434,1434,,Upcoming Meeting Agenda Items,,4-tac-meeting-short
+AGENDA TOPIC: agent skills repo,https://github.com/AcademySoftwareFoundation/tac/issues/1467,1467,,Upcoming Meeting Agenda Items,,4-tac-meeting-short
 New Project Proposal - OpenScriptIO,https://github.com/AcademySoftwareFoundation/tac/issues/1524,1524,,On Hold,,1-new-project-wg
 New Project Proposal - AETHER,https://github.com/AcademySoftwareFoundation/tac/issues/1566,1566,,On Hold,,1-new-project-wg
 New Project Proposal - OpenTrackIO,https://github.com/AcademySoftwareFoundation/tac/issues/1184,1184,2026-11-11,In Voting,,1-new-project-wg
 2026 TAC Priorities,https://github.com/AcademySoftwareFoundation/tac/issues/1208,1208,2026-03-04,On Hold,,3-tac-meeting-long
 Open Review Initiative,https://github.com/AcademySoftwareFoundation/tac/issues/436,436,2026-12-09,Upcoming Meeting Agenda Items,2025-10-01,2-annual-review
 Open Path Guiding Library (OpenPGL),https://github.com/AcademySoftwareFoundation/tac/issues/1218,1218,2027-01-13,Future Meeting Agenda Items,,2-annual-review
-Add Guide,https://github.com/AcademySoftwareFoundation/aswf-landscape/pull/1105,1105,2026-11-11,Next Meeting Agenda Items,,
-TAC Vice Chair 2027,https://github.com/AcademySoftwareFoundation/tac/issues/1551,1551,2026-11-11,Upcoming Meeting Agenda Items,,4-tac-meeting-short
-AGENDA TOPIC ASWF Project Health & Resource Framework,https://github.com/AcademySoftwareFoundation/tac/issues/1377,1377,2026-11-11,Upcoming Meeting Agenda Items,,3-tac-meeting-long
+TAC Vice Chair 2027,https://github.com/AcademySoftwareFoundation/tac/issues/1551,1551,2026-12-09,Upcoming Meeting Agenda Items,,4-tac-meeting-short
+AGENDA TOPIC ASWF Project Health & Resource Framework,https://github.com/AcademySoftwareFoundation/tac/issues/1377,1377,2026-12-09,Upcoming Meeting Agenda Items,,3-tac-meeting-long
 OpenTimelineIO,https://github.com/AcademySoftwareFoundation/tac/issues/477,477,2027-11-10,Future Meeting Agenda Items,2026-11-11,2-annual-review
-Dailies Notes Assistant (DNA),https://github.com/AcademySoftwareFoundation/tac/issues/1040,1040,2027-01-06,Future Meeting Agenda Items,,2-annual-review
 Zero Trust Working Group,https://github.com/AcademySoftwareFoundation/tac/issues/621,621,2027-01-20,Future Meeting Agenda Items,2026-10-28,2-annual-review
 Open Shading Language,https://github.com/AcademySoftwareFoundation/tac/issues/437,437,2027-10-27,Future Meeting Agenda Items,2026-10-28,2-annual-review
 OpenAssetIO,https://github.com/AcademySoftwareFoundation/tac/issues/516,516,2027-02-17,Future Meeting Agenda Items,2025-09-17,2-annual-review
 OpenFX,https://github.com/AcademySoftwareFoundation/tac/issues/514,514,2027-10-13,Future Meeting Agenda Items,2026-10-14,2-annual-review
-AGENDA TOPIC: agent skills repo,https://github.com/AcademySoftwareFoundation/tac/issues/1467,1467,,Next Meeting Agenda Items,,4-tac-meeting-short
 New Project Proposal - OpenMeta,https://github.com/AcademySoftwareFoundation/tac/issues/1331,1331,,On Hold,,1-new-project-wg
 New Project Proposal - SPK/SPFS,https://github.com/AcademySoftwareFoundation/tac/issues/915,915,,On Hold,,1-new-project-wg
 New Project Proposal - libsmpte2094-50,https://github.com/AcademySoftwareFoundation/tac/issues/1460,1460,,On Hold,,1-new-project-wg
 OpenAPV,https://github.com/AcademySoftwareFoundation/tac/issues/803,803,2027-09-29,Future Meeting Agenda Items,2026-09-30,2-annual-review
 DPEL,https://github.com/AcademySoftwareFoundation/tac/issues/472,472,2027-09-15,Future Meeting Agenda Items,2026-09-16,2-annual-review
 rawtoaces,https://github.com/AcademySoftwareFoundation/tac/issues/475,475,2027-09-01,Future Meeting Agenda Items,2026-09-02,2-annual-review
-AGENDA TOPIC: GitHub Security Manager role,https://github.com/AcademySoftwareFoundation/tac/issues/1434,1434,,Next Meeting Agenda Items,,4-tac-meeting-short
 OpenImageIO,https://github.com/AcademySoftwareFoundation/tac/issues/509,509,2027-08-18,Future Meeting Agenda Items,2026-08-19,2-annual-review
 OpenQMC,https://github.com/AcademySoftwareFoundation/tac/issues/434,434,2027-08-04,Future Meeting Agenda Items,2026-08-05,2-annual-review
 USD Working Group,https://github.com/AcademySoftwareFoundation/tac/issues/518,518,2027-08-04,Future Meeting Agenda Items,2026-08-05,2-annual-review
@@ -38,9 +39,8 @@ LFX Insights review for projects,https://github.com/AcademySoftwareFoundation/ta
 MaterialX,https://github.com/AcademySoftwareFoundation/tac/issues/486,486,2027-02-03,Future Meeting Agenda Items,2026-02-04,2-annual-review
 OpenColorIO,https://github.com/AcademySoftwareFoundation/tac/issues/474,474,2027-01-13,Future Meeting Agenda Items,2026-03-18,2-annual-review
 OpenVDB,https://github.com/AcademySoftwareFoundation/tac/issues/480,480,2027-02-03,Future Meeting Agenda Items,2026-02-18,2-annual-review
-D&I Working Group,https://github.com/AcademySoftwareFoundation/tac/issues/473,473,2027-01-06,Future Meeting Agenda Items,2026-01-21,2-annual-review
 Open RV,https://github.com/AcademySoftwareFoundation/tac/issues/1327,1327,,Future Meeting Agenda Items,,2-annual-review
 xStudio,https://github.com/AcademySoftwareFoundation/tac/issues/1329,1329,,Future Meeting Agenda Items,,2-annual-review
 ⚡rez crawling and classifying,https://github.com/AcademySoftwareFoundation/tac/issues/1362,1362,,On Hold,,
 LF Insights Wrapped 2026 – share your project's year in review,https://github.com/AcademySoftwareFoundation/tac/issues/1586,1586,,Upcoming Meeting Agenda Items,,4-tac-meeting-short
-Radiance Fields / Gaussian Splats: pipeline gaps and whether an ASWF working group is warranted,https://github.com/AcademySoftwareFoundation/tac/issues/1588,1588,,New Requests,,4-tac-meeting-short
+Radiance Fields / Gaussian Splats: pipeline gaps and whether an ASWF working group is warranted,https://github.com/AcademySoftwareFoundation/tac/issues/1588,1588,2026-12-09,Upcoming Meeting Agenda Items,,4-tac-meeting-short
