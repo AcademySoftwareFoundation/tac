@@ -44,13 +44,14 @@ Projects submitted to the {{ site.foundation_name }} at the Sandbox Stage are in
 To be accepted at the Sandbox stage, a project must:
 
 - Submit a completed Project Contribution Proposal to the TAC via the process outlined in the [Project Contribution Process].
+- Have an identified TAC sponsor. The TAC sponsor must be a [TAC representative]({% link index.md %}#tac-members), and it is the responsibility of the project to identify a TAC sponsor.
 - Complete and approve the Technical Charter and agree to transfer any relevant marks, domain names, accounts, and other assets, to The Linux Foundation or its affiliate, LF Projects, LLC or Linux Foundation Europe, and to assist in filing for any relevant unregistered trademarks.
 - Have a successful license scan with any critical issues remedied.
 - Provide administrator access to all project tools, such as its GitHub organization, collaboration and communication tools, and build/test infrastructure.
 - Provide such additional information as the TAC may reasonably request.
 
 {: .note }
-> The {{ site.foundation_name }} TAC expects projects to complete the requirements above within six months of the [Project Contribution Proposal][Project Contribution Process] submission. If a project is unable to complete the requirements in that timeframe, the TAC may request that the project reapply when they can focus on completing the requirements.
+> The {{ site.foundation_name }} TAC expects projects to complete the requirements above within six months of the [Project Contribution Proposal][Project Contribution Process] submission (this includes the requirement for having an identified TAC sponsor). If a project is unable to complete the requirements in that timeframe, the TAC may request that the project reapply when they can focus on completing the requirements.
 
 ### Approval Process
 
