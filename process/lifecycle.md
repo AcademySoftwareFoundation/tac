@@ -83,7 +83,7 @@ The TAC may request Sandbox Stage projects to provide updates outlining its prog
 
 ## Incubation Stage
 
-Incubation Stage projects are those that the TAC believes are, or have the potential to be, important to the ecosystem of projects or the ecosystem as a whole. They may be early-stage projects just getting started, or long-established projects with minimal resource needs. The Incubation Stage provides a beneficial, neutral home for these projects, fostering collaborative development and paving the way for deeper alignment with other {{ site.foundation_name }} projects.
+Incubation Stage projects are those that the TAC believes have demonstrated importance to the ecosystem of projects or the ecosystem as a whole. They may be early-stage projects just getting started, or long-established projects with minimal resource needs. The Incubation Stage provides a beneficial, neutral home for these projects, fostering collaborative development and paving the way for deeper alignment with other {{ site.foundation_name }} projects.
 
 ### Requirements
 
