@@ -1,12 +1,12 @@
 title,url,number,scheduled_date,status,last_review_date,meeting_label
+Dailies Notes Assistant (DNA),https://github.com/AcademySoftwareFoundation/tac/issues/1040,1040,2027-01-06,Next Meeting Agenda Items,,2-annual-review
+D&I Working Group,https://github.com/AcademySoftwareFoundation/tac/issues/473,473,2027-01-06,Next Meeting Agenda Items,2026-01-21,2-annual-review
 Radiance Fields / Gaussian Splats: pipeline gaps and whether an ASWF working group is warranted,https://github.com/AcademySoftwareFoundation/tac/issues/1588,1588,,Next Meeting Agenda Items,,4-tac-meeting-short
 AGENDA TOPIC ASWF Project Health & Resource Framework,https://github.com/AcademySoftwareFoundation/tac/issues/1377,1377,,Next Meeting Agenda Items,,3-tac-meeting-long
 New Project Proposal - OpenTrackIO,https://github.com/AcademySoftwareFoundation/tac/issues/1184,1184,2026-11-11,Upcoming Meeting Agenda Items,,1-new-project-wg
 AGENDA TOPIC: GitHub Security Manager role,https://github.com/AcademySoftwareFoundation/tac/issues/1434,1434,,Next Meeting Agenda Items,,4-tac-meeting-short
 AGENDA TOPIC: agent skills repo,https://github.com/AcademySoftwareFoundation/tac/issues/1467,1467,,Next Meeting Agenda Items,,4-tac-meeting-short
-Add Guide,https://github.com/AcademySoftwareFoundation/aswf-landscape/pull/1105,1105,2027-01-06,Future Meeting Agenda Items,,
-Dailies Notes Assistant (DNA),https://github.com/AcademySoftwareFoundation/tac/issues/1040,1040,2027-01-06,Future Meeting Agenda Items,,2-annual-review
-D&I Working Group,https://github.com/AcademySoftwareFoundation/tac/issues/473,473,2027-01-06,Future Meeting Agenda Items,2026-01-21,2-annual-review
+Add Guide,https://github.com/AcademySoftwareFoundation/aswf-landscape/pull/1105,1105,2027-01-06,Next Meeting Agenda Items,,
 New Project Proposal - OpenScriptIO,https://github.com/AcademySoftwareFoundation/tac/issues/1524,1524,,On Hold,,1-new-project-wg
 New Project Proposal - AETHER,https://github.com/AcademySoftwareFoundation/tac/issues/1566,1566,,On Hold,,1-new-project-wg
 2026 TAC Priorities,https://github.com/AcademySoftwareFoundation/tac/issues/1208,1208,2026-03-04,On Hold,,3-tac-meeting-long
@@ -45,3 +45,4 @@ xStudio,https://github.com/AcademySoftwareFoundation/tac/issues/1329,1329,,Futur
 ⚡rez crawling and classifying,https://github.com/AcademySoftwareFoundation/tac/issues/1362,1362,,On Hold,,
 LF Insights Wrapped 2026 – share your project's year in review,https://github.com/AcademySoftwareFoundation/tac/issues/1586,1586,2026-12-09,Upcoming Meeting Agenda Items,,4-tac-meeting-short
 AGENDA TOPIC Standards @ ASWF,https://github.com/AcademySoftwareFoundation/tac/issues/1591,1591,2026-12-09,Upcoming Meeting Agenda Items,,
+Various cleanups to the lifecycle,https://github.com/AcademySoftwareFoundation/tac/pull/1593,1593,,Upcoming Meeting Agenda Items,,
