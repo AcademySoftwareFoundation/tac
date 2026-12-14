@@ -51,6 +51,9 @@ To be accepted at the Sandbox stage, a project must:
 - Provide such additional information as the TAC may reasonably request.
 
 {: .note }
+> The role of __TAC Sponsor__ is to both be in support of the project proposal, but also either participate themselves in the project, or have persons from thier organization participate in the project. A TAC representative should __not__ be a TAC Sponsor if it has no intention of themselves participating, or having persons from thier organization participate in the project.
+
+{: .note }
 > The {{ site.foundation_name }} TAC expects projects to complete the requirements above within six months of the [Project Contribution Proposal][Project Contribution Process] submission (this includes the requirement for having an identified TAC sponsor). If a project is unable to complete the requirements in that timeframe, the TAC may request that the project reapply when they can focus on completing the requirements.
 
 ### Approval Process
