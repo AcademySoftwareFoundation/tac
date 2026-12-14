@@ -109,7 +109,7 @@ To help individuals not be inundated with calendar overload, try to follow these
 [Community Calendar]: {{ site.calendar_url }}
 [cancel meeting instructions]: https://docs.linuxfoundation.org/lfx/project-control-center/v2-latest-version/collaborations/meetings/delete-meetings
 [access to public calendar link instructions]: https://docs.linuxfoundation.org/lfx/project-control-center/v2-latest-version/collaborations/meetings
-[individual dashboard meetings instructions]: https://docs.linuxfoundation.org/lfx/my-profile/meetings
+[individual dashboard meetings instructions]: https://app.lfx.dev/docs/meetings
 [create meeting instructions]: https://docs.linuxfoundation.org/lfx/project-control-center/v2-latest-version/collaborations/meetings/scheduling-a-meeting
 [change meeting instructions]: https://docs.linuxfoundation.org/lfx/project-control-center/v2-latest-version/collaborations/meetings/manage-meetings
 [pcc access request instructions]: https://jira.linuxfoundation.org/plugins/servlet/desk/portal/4/create/358
@@ -117,4 +117,4 @@ To help individuals not be inundated with calendar overload, try to follow these
 [remove individuals from committee instructions]: https://docs.linuxfoundation.org/lfx/project-control-center/v2-latest-version/collaborations/committees/deleting-a-member-from-a-committee
 [email meeting participants PCC]: https://docs.linuxfoundation.org/lfx/project-control-center/v2-latest-version/collaborations/meetings
 [zoom meeting recording instructions]: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059856
-[find host key]: https://docs.linuxfoundation.org/lfx/my-profile/meetings/find-your-host-key
+[find host key]: https://app.lfx.dev/docs/meetings/host-controls
