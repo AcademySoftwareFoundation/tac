@@ -65,7 +65,7 @@ In conjunction with the [LF Staff]({{ site.helpdesk_url }}) and TAC voting repre
 The Sandbox Stage benefits are outlined below.
 
 - Neutral hosting of the project's community and key assets (e.g., trademark, domain, etc.).
-- Access to the {{ site.foundation_name }} collaboration infrastructure (including GitHub, JIRA, Confluence, mailing lists, 1Password, and Slack).
+- Access to the {{ site.foundation_name }} collaboration infrastructure (including GitHub, Confluence, mailing lists, 1Password, and Slack).
 - Right to refer to the project as an {{ site.foundation_name }} Sandbox Project, and use the {{ site.foundation_name }} Sandbox Project logo in the project’s code repository (subject to the {{ site.foundation_name }} Branding Guidelines).
 - Help to create the project’s artwork, website, and other required creative work.
 - A sponsor from the TAC will assist the project in reaching the [Incubation Stage] and facilitate collaboration with other project communities.
