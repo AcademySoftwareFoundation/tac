@@ -80,6 +80,9 @@ TSC charters do not dictate the specific terms or election processes for any of 
 
 TSC meetings allow the project community to share updates and discuss issues and plans. All TSC meetings are considered open to the public unless there is a sensitive issue to discuss ( in the case of private meetings, Linux Foundation staff should be present at such meetings ).
 
+{: .note }
+> All project meetings MUST present the Antitrust Policy notice at the beginning of the meeting. This can either be in the slidedeck itself ( see the [Presentation Template]({{ site.presentation_template_url }}) ) or in the text of the meeting agenda document ( [example]({% link meetings/template.md %}) ).
+
 It's recommended to schedule meetings on a regular cadence ( for example, every other week at 2:00 pm US Pacific Time ). Many project communities alternate TSC meeting times if project members are globally dispersed ( for example, one time that is US Eastern/Europe friendly and another that is US Pacific/Asia/Australia friendly ).
 
 ### Scheduling logistics
@@ -129,11 +132,11 @@ Just like TSC Meetings, subgroup meetings must be open to anyone interested in p
 - Evaluate the subgroups on a regularly scheduled basis, and try not to keep them around indefinitely. Once their larger goals have been achieved, they can be folded back into normal TSC operations.
 
 
-[TAC Mailing List]: https://lists.aswf.io/g/tac
-[TAC Private Mailing List]: https://lists.aswf.io/g/tac-private
-[Technical Leads Mailing List]: https://lists.aswf.io/g/technical-project-leads
+[TAC Mailing List]: {{ site.tac_mailing_list_url }}
+[TAC Private Mailing List]: {{ site.tac_private_mailing_list_url }}
+[Technical Leads Mailing List]: {{ site.leads_mailing_list_url }}
 [LFX Project Control Center]: https://projectadmin.lfx.linuxfoundation.org/
-[Service Desk]: https://servicedesk.aswf.io
+[Service Desk]: {{ site.helpdesk_url }}
 [LFX PCC Meeting Management Docs]: https://docs.linuxfoundation.org/lfx/project-control-center/v2-latest-version/collaborations/meetings
 [LFX PCC Committee Management Docs]: https://docs.linuxfoundation.org/lfx/project-control-center/v2-latest-version/collaborations/committees
 [GitHub Teams Docs]: https://docs.github.com/en/organizations/organizing-members-into-teams/about-teams
