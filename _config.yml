@@ -40,7 +40,9 @@ wiki_url: "https://wiki.aswf.io"
 lfx_insights_url: "https://insights.linuxfoundation.org/collection/details/academy-software-foundation"
 tac_mailing_list_url: "https://lists.aswf.io/g/tac"
 tac_mailing_list_email: tac@lists.aswf.io
+tac_private_mailing_list_url: https://lists.aswf.io/g/tac-private
 tac_private_mailing_list_email: tac-private@lists.aswf.io
+leads_mailing_list_url: https://lists.aswf.io/g/technical-project-leads
 leads_mailing_list_email: technical-project-leads@lists.aswf.io
 website_url: "https://aswf.io"
 blog_url: "https://aswf.io/blog"
@@ -53,6 +55,7 @@ mission_statement_url: https://www.aswf.io/about/
 tac_agenda_url: https://github.com/orgs/AcademySoftwareFoundation/projects/19
 artwork_url: 'https://artwork.aswf.io'
 election_guidelines_url: 'https://github.com/AcademySoftwareFoundation/foundation/blob/main/elections.md'
+presentation_template_url: https://artwork.aswf.io/other/aswf/aswf-presentation-template.pptx
 
 # Foundation Settings
 foundation_name: "Academy Software Foundation"
